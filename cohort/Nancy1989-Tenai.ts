@@ -6,8 +6,8 @@ interface CohortMember {
 }
 
 const me: CohortMember = {
-  name: "Your Name",
-  location: "Nairobi, Kenya",
+  name: "Nancy Tenai",
+  location: "Turkana, Kenya",
   goals: ["build web apps", "learn TypeScript", "get a developer job"],
   githubUrl: "https://github.com/Nancy1989-Tenai",
 };
